@@ -1,0 +1,109 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --background: 38 33% 96%;
+    --foreground: 215 40% 12%;
+
+    --card: 0 0% 100%;
+    --card-foreground: 215 40% 12%;
+
+    --primary: 213 65% 22%;
+    --primary-foreground: 38 33% 96%;
+
+    --secondary: 38 25% 90%;
+    --secondary-foreground: 215 40% 12%;
+
+    --muted: 38 20% 92%;
+    --muted-foreground: 215 15% 40%;
+
+    --accent: 32 75% 52%;
+    --accent-foreground: 0 0% 100%;
+
+    --destructive: 0 70% 45%;
+    --destructive-foreground: 0 0% 100%;
+
+    --border: 215 15% 85%;
+    --input: 215 15% 85%;
+    --ring: 213 65% 22%;
+
+    --radius: 0.5rem;
+  }
+
+  * {
+    border-color: hsl(var(--border));
+  }
+
+  body {
+    @apply bg-background text-foreground font-sans antialiased;
+    font-feature-settings: "ss01", "cv11";
+  }
+
+  h1,
+  h2,
+  h3,
+  .font-display {
+    font-family: "Fraunces", Georgia, serif;
+    font-feature-settings: "ss01";
+    letter-spacing: -0.01em;
+  }
+}
+
+@layer components {
+  .paper-grain {
+    background-image: radial-gradient(
+      circle at 1px 1px,
+      hsla(215, 40%, 12%, 0.04) 1px,
+      transparent 0
+    );
+    background-size: 18px 18px;
+  }
+
+  /* Markdown styling for streamed advice */
+  .prose-advice h1,
+  .prose-advice h2,
+  .prose-advice h3 {
+    @apply font-display text-foreground mt-6 mb-3;
+  }
+  .prose-advice h2 {
+    @apply text-xl;
+  }
+  .prose-advice h3 {
+    @apply text-lg;
+  }
+  .prose-advice p {
+    @apply mb-3 leading-relaxed;
+  }
+  .prose-advice ul {
+    @apply list-disc pl-5 mb-3 space-y-1;
+  }
+  .prose-advice ol {
+    @apply list-decimal pl-5 mb-3 space-y-1;
+  }
+  .prose-advice strong {
+    @apply font-semibold text-primary;
+  }
+  .prose-advice blockquote {
+    @apply border-l-4 border-accent bg-accent/5 px-4 py-2 my-4 italic text-sm;
+  }
+  .prose-advice code {
+    @apply bg-muted px-1.5 py-0.5 rounded text-sm font-mono;
+  }
+  .prose-advice table {
+    @apply w-full text-sm border-collapse my-4;
+  }
+  .prose-advice thead {
+    @apply bg-muted;
+  }
+  .prose-advice th {
+    @apply text-left font-semibold px-3 py-2 border border-border;
+  }
+  .prose-advice td {
+    @apply px-3 py-2 border border-border align-top;
+  }
+  .prose-advice tbody tr:nth-child(even) {
+    @apply bg-muted/40;
+  }
+}

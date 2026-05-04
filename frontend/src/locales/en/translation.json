@@ -1,0 +1,105 @@
+{
+  "app": {
+    "name": "Greek Tax Assistant"
+  },
+  "nav": {
+    "home": "Home",
+    "advice": "Get advice",
+    "history": "History",
+    "logout": "Log out",
+    "login": "Log in",
+    "register": "Sign up"
+  },
+  "home": {
+    "headline": "File smarter, not harder.",
+    "lede": "An AI-powered companion that takes the guesswork out of your Greek E1 tax return. Enter your numbers, get a clear estimate and concrete next steps — in English or Greek.",
+    "cta": "Get started",
+    "feature_one_title": "Built for the E1 form",
+    "feature_one_body": "Designed around the Greek income tax return, with brackets and credits for tax year 2024.",
+    "feature_two_title": "Plain-language advice",
+    "feature_two_body": "No jargon. The model explains what to do next and where you might owe or be owed.",
+    "feature_three_title": "Streaming, in your language",
+    "feature_three_body": "Advice is generated live in English or Greek so you can read it as it arrives."
+  },
+  "auth": {
+    "login_title": "Welcome back",
+    "login_subtitle": "Log in to access your tax advisor.",
+    "register_title": "Create an account",
+    "register_subtitle": "It only takes a moment.",
+    "email": "Email",
+    "password": "Password",
+    "submit_login": "Log in",
+    "submit_register": "Sign up",
+    "no_account": "No account yet?",
+    "have_account": "Already have an account?",
+    "to_register": "Sign up",
+    "to_login": "Log in",
+    "errors": {
+      "email_invalid": "Enter a valid email address.",
+      "password_short": "Password must be at least 8 characters.",
+      "credentials": "Email or password is incorrect.",
+      "duplicate": "An account with this email already exists.",
+      "generic": "Something went wrong. Please try again."
+    }
+  },
+  "form": {
+    "title": "Your tax information",
+    "subtitle": "Enter the figures from your records. We do not store any of your data.",
+    "marital_status": "Marital status",
+    "marital": {
+      "single": "Single",
+      "married_joint": "Married (joint filing)",
+      "married_separate": "Married (separate filing)",
+      "divorced": "Divorced",
+      "widowed": "Widowed"
+    },
+    "dependent_children": "Dependent children",
+    "section_income": "Income & Tax Withheld",
+    "salary_income_eur": "Salary income (€)",
+    "pension_income_eur": "Pension income (€)",
+    "tax_withheld_employment_eur": "Tax withheld at source (€)",
+    "freelance_net_profit_eur": "Freelance / self-employment net profit (€)",
+    "rental_income_gross_eur": "Gross rental income (€)",
+    "section_tekmiria": "Car (Tekmiria)",
+    "car_engine_cc": "Engine capacity (cc, 0 = no car)",
+    "car_first_registration_year": "First registration year",
+    "section_deductions": "Deductions",
+    "electronic_payments_total_eur": "Electronic payments total (€)",
+    "notes": "Additional notes (optional)",
+    "notes_placeholder": "Anything else the advisor should know?",
+    "submit": "Get my tax advice",
+    "submit_loading": "Generating advice…",
+    "errors": {
+      "required": "This field is required.",
+      "non_negative": "Value cannot be negative.",
+      "integer": "Whole number required.",
+      "not_a_number": "Enter a valid number (e.g. 10000 or 10000.50)."
+    }
+  },
+  "advice": {
+    "title": "Your tax overview",
+    "waiting": "Waiting for the model to start…",
+    "regenerate": "Regenerate",
+    "back_to_form": "Back to form",
+    "stream_error": "The connection was interrupted. You can try again.",
+    "disclaimer_title": "Important",
+    "disclaimer_body": "This is not professional tax advice. Always confirm with a licensed Greek accountant before filing."
+  },
+  "history": {
+    "title": "Advice history",
+    "subtitle": "Your previous tax advice requests.",
+    "empty": "No history yet. Submit a tax form to get started.",
+    "item_title": "Tax overview",
+    "income": "Income",
+    "car": "Car",
+    "loan": "Loan repayment",
+    "no_response": "Response not saved.",
+    "loading": "Loading history…",
+    "error": "Could not load history."
+  },
+  "language": {
+    "switch": "Language",
+    "en": "English",
+    "el": "Ελληνικά"
+  }
+}
