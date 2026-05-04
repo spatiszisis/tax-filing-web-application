@@ -68,6 +68,9 @@ An AI-assisted web application that helps individuals prepare their Greek **E1 i
 - **Backend** — FastAPI on Python 3.12, Pydantic v2, python-jose for JWT, passlib + bcrypt for password hashing, SQLAlchemy 2.0 (async) + asyncpg for PostgreSQL, redis-py for the blacklist, the official OpenAI Python SDK for streaming completions.
 - **Persistence** — PostgreSQL stores users and request history. Alembic manages schema migrations. Redis is used for token revocation only.
 
+**Railway setup:**
+![Railway Architecture](./railway.png)
+
 ---
 
 ## Quick start (Docker)
